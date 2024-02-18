@@ -24,7 +24,7 @@ const TFSA = () => {
                     <h2 className="text-3xl font-bold mb-4">All About Tax-Free Savings Accounts (TFSA)</h2>
                     <p className="text-gray-100">
                         Learn how TFSA works, its benefits, contribution limits, and various investment options.
-                    </p>
+                    </p><br></br>
                     <p className="text-gray-100">
                         A Tax-Free Savings Account (TFSA) is a registered account that allows Canadians to earn investment income tax-free. You can use a TFSA to save for any goal, whether it's a short-term goal like a new TV or a long-term goal like retirement. The TFSA complements other savings plans like pensions and registered retirement savings plans (RRSPs).
                     </p>
